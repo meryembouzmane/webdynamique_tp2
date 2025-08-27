@@ -1,0 +1,193 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+nav {
+  background-color: #0ca1ac;
+  padding: 20px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  & li {
+    display: inline;
+    margin-right: 20px;
+    font-weight: bold;
+    font-size: 20px;
+    padding: 10px;
+    list-style: none;
+  }
+
+  & a {
+    text-decoration: none;
+    color: black;
+  }
+}
+
+h1 {
+  text-align: center;
+  margin: 20px 0;
+  color: black;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  width: 30%;
+  margin: 20px auto;
+  padding: 20px;
+
+  & label {
+    margin-bottom: 10px;
+    font-weight: bold;
+  }
+
+  & .btn {
+    background-color: #0ca1ac;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+
+  & input {
+    margin-bottom: 20px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+  }
+
+  & .btn:hover {
+    background-color: #097a80;
+  }
+
+  & textarea {
+    width: 100%;
+    height: 150px;
+    font-size: 1.2em;
+    margin-bottom: 20px;
+  }
+}
+
+table {
+  width: 50%;
+  border-collapse: collapse;
+  margin-bottom: 2em;
+  margin-inline: auto;
+}
+
+thead {
+  background-color: #003e7e;
+}
+
+thead th {
+  color: #fff;
+  font-weight: bold;
+  padding: 12px 8px;
+  text-align: left;
+  border-bottom: 2px solid #007c85;
+  font-size: 1.1em;
+  letter-spacing: 1px;
+}
+
+tbody tr {
+  border-bottom: 1px solid #ddd;
+}
+
+tbody td {
+  padding: 10px 8px;
+  font-size: 1em;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #f6f6f6;
+}
+
+td a {
+  color: #222;
+  text-decoration: underline;
+  font-weight: normal;
+  text-decoration: none;
+}
+
+td a:hover {
+  color: #009ca3;
+}
+
+.article-content {
+  max-width: 1000px;
+  margin: 0 auto 30px auto;
+  font-size: 1.2em;
+  line-height: 1.7;
+  text-align: justify;
+}
+
+.article-meta {
+  max-width: 1000px;
+  margin: 0 auto 20px auto;
+  font-size: 1.1em;
+  color: #444;
+}
+
+.article-meta strong {
+  color: #009ca3;
+}
+
+.salut-user {
+  text-align: left;
+  font-size: 1.3em;
+  color: #009ca3;
+  font-weight: bold;
+  margin: 50px 0px 0px 50px;
+  letter-spacing: 1px;
+}
+
+.btn1 {
+  background: red;
+  color: #fff;
+  border: none;
+  padding: 12px 32px;
+  border-radius: 6px;
+  font-size: 1.1em;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.btn1:hover {
+  background: #009ca3;
+}
+
+.btn2 {
+  background: #009ca3;
+  color: #fff;
+  border: none;
+  padding: 12px 32px;
+  border-radius: 6px;
+  font-size: 1.1em;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+  text-decoration: none;
+  display: inline-block;
+  margin-left: 270px;
+}
+
+.btn2:hover {
+  background: #007c85;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #0ca1ac;
+  color: white;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+}
